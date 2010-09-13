@@ -1,7 +1,0 @@
-Hi Tim,
-
-Is there an end-to-end working example anywhere. I am not overly familiar with oauth and I am getting myself very confused. If I could just return a simple collection of invoices I would be right from there.
-
-Please let me know if you have anything.
-
-Ryan
